@@ -41,6 +41,12 @@ The objective of this project is to:
 
 The Entity-Relationship (ER) Diagram represents the logical structure of the Hospital Database and defines how different entities interact with each other.
 
+<h2 align="center">📐 ER Diagram</h2>
+
+<p align="center">
+  <img src="flow_daigram.svg" width="900">
+</p>
+
 #### 🔹 Entities & Relationships
 
 * **Departments**
